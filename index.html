@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 بنوتي ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#3d0a12;font-family:Georgia,serif;color:#fff;overflow-x:hidden;text-align:center}
+.snow{position:fixed;top:-10px;color:#fff;animation:fall linear infinite;z-index:1;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh)}}
+.page{min-height:100vh;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;position:relative;z-index:2}
+.page.active{display:flex}
+.envelope{width:340px;max-width:90vw;background:#fff8e7;border-radius:8px;position:relative;padding:40px 20px 20px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.envelope h2{color:#5a1a1a;font-style:italic;font-weight:normal;font-size:32px}
+.seal{width:70px;height:70px;background:#7a1a1a;border-radius:50%;margin:20px auto;display:flex;align-items:center;justify-content:center;font-size:30px;cursor:pointer;box-shadow:0 0 0 3px #a33, inset 0 0 10px rgba(0,0,0,.4)}
+input{background:transparent;border:none;border-bottom:1px solid #d4b98a;color:#e8c88a;text-align:center;font-size:22px;padding:10px;outline:none;width:200px;font-family:inherit}
+input::placeholder{color:#b89a6a}
+.btn{background:#2a070d;border:1px solid #d4b98a;color:#e8c88a;padding:12px 30px;border-radius:30px;margin-top:20px;cursor:pointer;font-size:16px}
+.letter{background:#fff8e7;color:#4a2c2c;width:360px;max-width:92vw;border:10px solid #f5e6c8;border-radius:12px;padding:25px 20px;text-align:right;line-height:1.9;position:relative}
+.letter h3{text-align:center;font-style:italic;color:#6b2a2a;margin-bottom:10px}
+.letter p{font-size:17px}
+.gallery{width:340px;max-width:92vw;height:440px;position:relative;margin:15px 0}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:15px;position:absolute;top:0;left:0;display:none;border:5px solid #fff8e7}
+.gallery img.show{display:block}
+.counter{display:flex;gap:8px;justify-content:center;margin:15px 0}
+.counter div{background:#fff8e7;color:#4a2c2c;padding:12px 8px;border-radius:10px;min-width:70px}
+.counter b{font-size:24px;display:block}
+.counter span{font-size:11px}
+.timeline{width:340px;max-width:92vw;text-align:right;margin-top:10px}
+.timeline div{background:#fff8e7;color:#4a2c2c;padding:15px;border-radius:10px;margin:10px 0;text-align:center;font-size:17px}
+</style>
+</head>
+<body>
+
+<div class="page active" id="p1">
+  <div class="envelope">
+    <h2>2027 بنوتي ❤️</h2>
+    <div class="seal" onclick="wrongPass()">🌹</div>
+    <p style="color:#999;font-size:14px">tap the seal</p>
+  </div>
+  <p style="margin-top:20px;color:#d4b98a">secret word</p>
+  <input id="pass" placeholder="اكتبي الكلمة" inputmode="numeric">
+  <button class="btn" onclick="check()">→</button>
+  <p id="err" style="color:#ff9a9a;margin-top:10px"></p>
+</div>
+
+<div class="page" id="p2">
+  <div class="letter">
+    <h3>رساله لبنوتي اللي داخله مع ابوها السنه الجديده 2027 هابي نيو ير😂❤️.
+</h3>
+    <p>
+    احم احم مش عارف اقول ايه😂 بس كل سنه وانتي معايا يابنوتي وداخلين 2027مع بعض وكل سنه وانتي معايا وعلي قلبي كده ومليا عيني ❤️ ومعايا فالوحشه قبل الحلوه وكل سنه وانا بحبك ومش هبعد عنك وهفضل اعوضك علي كل حاجه وحشه عديتي عليها عشان انتي قلب بابا من جوا وكل سنه واحنا مع بعض ومش هتبقي اخر سنه كده كده  عاوز اقولق اني بحبك وهفضل احبك وبموت فيكي وبخاف عليكي اكتر من نفسي وبقيتي اغلا حاجه في حياتي ربنا يخليكي ليا يابنوتي وبحبكككككك ياقلب بابا ونور عين بابا ❤️🥹لو معاك إنسانه شايله عنك أوعي تغدر بيهااااا زي بنت حياتي حب عمريي لماً ميلت عليها شوفت فيها رجوله دي الي كلو جالي شاكر فيهااااا    
+❤️❤️👑    </p>
+  </div>
+  <button class="btn" onclick="show('p3')">Our memories →</button>
+</div>
+
+<div class="page" id="p3">
+  <h2>ذكرياتنا سوا</h2>
+  <div class="gallery" onclick="nextPic()">
+    <img src="pic1.jpg" class="show">
+    <img src="pic2.jpg">
+    <img src="pic3.jpg">
+    <img src="pic4.jpg">
+    <img src="pic5.jpg">
+    <img src="pic6.jpg">
+  </div>
+  <p id="count">1 / 6</p>
+  <p style="font-size:13px;color:#d4b98a">tap or swipe - دوسي على الصورة</p>
+  <button class="btn" onclick="show('p4')">بقالنا سوا ↓</button>
+</div>
+
+<div class="page" id="p4">
+  <h2>بقالنا سوا</h2>
+  <div class="counter">
+    <div><b id="d">0</b><span>DAYS</span></div>
+    <div><b id="h">0</b><span>HOURS</span></div>
+    <div><b id="m">0</b><span>MINS</span></div>
+    <div><b id="s">0</b><span>SECS</span></div>
+  </div>
+  <p style="margin:10px 0;color:#e8c88a">وكل ثانية بتعدي بنبسط اكتر اننا سوا</p>
+  <div class="timeline">
+    <h3 style="text-align:center">تواريخ مش هننساها</h3>
+    <div>أول مرة اتكلمنا فيها 5/11/2025 ❤️</div>
+    <div>عيد ميلادك 3/7/2011 😍</div>
+  </div>
+  <h3 style="margin-top:20px;font-style:italic">happy new year 2027 ❤️</h3>
+  <button class="btn" onclick="show('p2')">Read it again ↺</button>
+</div>
+
+<audio id="song" loop><source src="song.mp3" type="audio/mpeg"></audio>
+
+<script>
+let idx=0;
+const pics=document.querySelectorAll('.gallery img');
+function show(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.getElementById('song').play().catch(()=>{});
+  window.scrollTo(0,0);
+}
+function check(){
+  if(document.getElementById('pass').value.trim() === '2027'){
+    show('p2');
+  }else{
+    document.getElementById('err').innerText='الكلمة غلط، جربي تاني ي حبيبتي';
+  }
+}
+function wrongPass(){ alert('اكتبي الكلمة السر الأول 2027'); }
+function nextPic(){
+  pics[idx].classList.remove('show');
+  idx=(idx+1)%pics.length;
+  pics[idx].classList.add('show');
+  document.getElementById('count').innerText=(idx+1)+' / '+pics.length;
+}
+for(let i=0;i<30;i++){
+  let s=document.createElement('div'); s.className='snow'; s.innerHTML='❄️';
+  s.style.left=Math.random()*100+'vw'; s.style.animationDuration=(4+Math.random()*5)+'s';
+  s.style.fontSize=(10+Math.random()*12)+'px'; s.style.opacity=.7;
+  document.body.appendChild(s);
+}
+const start=new Date('2025-11-05T00:00:00');
+setInterval(()=>{
+  let diff=new Date()-start;
+  document.getElementById('d').innerText=Math.floor(diff/86400000);
+  document.getElementById('h').innerText=Math.floor(diff/3600000)%24;
+  document.getElementById('m').innerText=Math.floor(diff/60000)%60;
+  document.getElementById('s').innerText=Math.floor(diff/1000)%60;
+},1000);
+</script>
+</body>
+</html>
